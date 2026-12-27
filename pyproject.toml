@@ -14,7 +14,7 @@ classifiers = [
 dependencies = [
   "libusb1",
   "libusb-package",
-  "opendbc @ git+https://github.com/commaai/opendbc.git@6cd8a71d18019b50173f107018b98f8293813858#egg=opendbc",
+  "opendbc @ git+https://github.com/nathanakalish/opendbc.git@db77a024acf0e5eaae4ab8fbbd74df40c5d81955#egg=opendbc",
 ]
 
 [project.optional-dependencies]
