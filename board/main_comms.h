@@ -380,7 +380,7 @@ int comms_control_handler(ControlPacket_t *req, uint8_t *resp) {
         print("Clearing CAN CAN ring buffer failed: wrong bus number\n");
       }
       break;
-    // **** 0xf3: Heartbeat. Resets heartbeat counter. param1: engaged, param2: steering with cruise off
+    // **** 0xf3: Heartbeat. Resets heartbeat counter. param1: engaged, param2: the driver has steering without cruise switched on
     case 0xf3:
       {
         heartbeat_counter = 0U;
